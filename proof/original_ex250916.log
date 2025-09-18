@@ -1,0 +1,25 @@
+#Software: Microsoft Internet Information Services 10.0
+#Version: 1.0
+#Date: 2025-09-16 07:22:07
+#Fields: date time s-sitename cs-method cs-uri-stem cs-uri-query cs-username c-ip cs-version cs(User-Agent) cs(Referer) sc-status sc-bytes cs-bytes
+2025-09-16 07:22:07 W3SVC115 GET /robots.txt - - 4.227.36.70 HTTP/2 Mozilla/5.0+AppleWebKit/537.36+(KHTML,+like+Gecko;+compatible;+GPTBot/1.2;++https://openai.com/gptbot) - 200 499 323
+2025-09-16 07:22:08 W3SVC115 GET /sitemap.xml - - 20.171.207.156 HTTP/2 Mozilla/5.0+AppleWebKit/537.36+(KHTML,+like+Gecko;+compatible;+GPTBot/1.2;++https://openai.com/gptbot) - 200 592 324
+#Software: Microsoft Internet Information Services 10.0
+#Version: 1.0
+#Date: 2025-09-16 07:59:45
+#Fields: date time s-sitename cs-method cs-uri-stem cs-uri-query cs-username c-ip cs-version cs(User-Agent) cs(Referer) sc-status sc-bytes cs-bytes
+2025-09-16 07:59:44 W3SVC115 GET /.git/config - - 44.200.14.106 HTTP/1.1 Mozilla/5.0+(Linux;+U;+Android+9;+zh-cn;+PCCM00+Build/PKQ1.190223.001)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Version/4.0+Chrome/70.0.3538.80+Mobile+Safari/537.36+OppoBrowser/20.6.0.0.2beta - 404 1431 349
+#Software: Microsoft Internet Information Services 10.0
+#Version: 1.0
+#Date: 2025-09-16 09:18:57
+#Fields: date time s-sitename cs-method cs-uri-stem cs-uri-query cs-username c-ip cs-version cs(User-Agent) cs(Referer) sc-status sc-bytes cs-bytes
+2025-09-16 09:18:57 W3SVC115 GET /robots.txt - - 66.249.66.69 HTTP/1.1 Mozilla/5.0+(compatible;+Googlebot/2.1;++http://www.google.com/bot.html) - 200 509 260
+2025-09-16 09:18:57 W3SVC115 GET /url-from-js-variable-name - - 66.249.66.195 HTTP/1.1 Mozilla/5.0+(Linux;+Android+6.0.1;+Nexus+5X+Build/MMB29P)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/140.0.7339.127+Mobile+Safari/537.36+(compatible;+Googlebot/2.1;++http://www.google.com/bot.html) - 404 1412 547
+2025-09-16 09:20:12 W3SVC115 GET /url-from-js-object-property - - 66.249.66.169 HTTP/1.1 Mozilla/5.0+(Linux;+Android+6.0.1;+Nexus+5X+Build/MMB29P)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/140.0.7339.127+Mobile+Safari/537.36+(compatible;+Googlebot/2.1;++http://www.google.com/bot.html) - 404 1412 549
+2025-09-16 09:21:03 W3SVC115 GET /url-from-js-comment-block-2 - - 66.249.76.201 HTTP/1.1 Mozilla/5.0+(Linux;+Android+6.0.1;+Nexus+5X+Build/MMB29P)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/140.0.7339.127+Mobile+Safari/537.36+(compatible;+Googlebot/2.1;++http://www.google.com/bot.html) - 404 1412 549
+2025-09-16 09:22:07 W3SVC115 GET /url-from-js-comment-block-1 - - 66.249.76.202 HTTP/1.1 Mozilla/5.0+(Linux;+Android+6.0.1;+Nexus+5X+Build/MMB29P)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/140.0.7339.127+Mobile+Safari/537.36+(compatible;+Googlebot/2.1;++http://www.google.com/bot.html) - 404 1412 549
+#Software: Microsoft Internet Information Services 10.0
+#Version: 1.0
+#Date: 2025-09-16 15:44:33
+#Fields: date time s-sitename cs-method cs-uri-stem cs-uri-query cs-username c-ip cs-version cs(User-Agent) cs(Referer) sc-status sc-bytes cs-bytes
+2025-09-16 15:44:33 W3SVC115 GET / - - 45.148.10.248 HTTP/1.1 Mozilla/5.0+(Macintosh;+Intel+Mac+OS+X+10_15_7)+AppleWebKit/537.36+(KHTML,+like+Gecko)+Chrome/98.0.4758.136+Safari/537.36 - 200 1144 270

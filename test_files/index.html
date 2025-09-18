@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Google Crawler Critical Bug Test - HREF Parsing - 2025-09-03</title>
+  </head>
+  <body>
+    <h1>Google Crawler Critical Bug Test - HREF Parsing - 2025-09-03</h1>
+    <h2>
+      This website is a test for demonstrating Google crawler <strong>critical bug</strong> about HREF (Hypertext
+      Reference) parsing based on bad methodology.
+    </h2>
+    <p>Purpose of the test:</p>
+    <p>
+      This website does not contain any HTML HREF URLs, so it is expected that the Google crawler will not find any
+      links to follow.
+    </p>
+    <ul>
+      <li>Check that Google crawler parse or not HREF URLs from HTML comments</li>
+      <li>Check that Google crawler parse or not HREF URLs from JavaScript comments</li>
+      <li>Check that Google crawler parse or not HREF URLs from JavaScript variable declarations</li>
+      <li>Check that Google crawler parse or not HREF URLs from JavaScript object declarations</li>
+    </ul>
+    <!--
+    This is a regular HTML comment block and crawler should NOT parse HREF urls from here
+    href = "/url-from-html-comment-block"
+    -->
+    <script>
+      // This is a regular JavaScript comment block, and crawler should NOT parse HREF urls from here
+      // const href = "/url-from-js-comment-block-1";
+      // href = "/url-from-js-comment-block-2";
+
+      // This is a regular JavaScript variable declaration, and crawler should NOT parse HREF urls from here
+      const href = "/url-from-js-variable-name";
+
+      // This is a regular JavaScript object declaration, and crawler should NOT parse HREF urls from here
+      const object = { langCode: "en", countryCode: "US", href: "/url-from-js-object-property" };
+    </script>
+  </body>
+</html>

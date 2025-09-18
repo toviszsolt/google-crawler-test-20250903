@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://google-crawler-test-20250903.stacklegend.com/sitemap.xml

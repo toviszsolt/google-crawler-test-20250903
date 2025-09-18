@@ -60,9 +60,11 @@ Find out whether Google Crawler collects non-existent (phantom) URLs from parts 
 
   https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers#googleother
 
-- **Important Note**: Since GoogleOther is specifically used for research purposes and doesn't affect Google Search
-  rankings or indexing, the practical SEO impact may be limited. However, it still represents unexpected crawler
-  behavior that can affect server resources.
+- **Important Note**: While Google's documentation states that GoogleOther is used for research purposes and "has no
+  effect on Google Search or other products," the reality is more complex. These phantom URLs do appear in Google Search
+  Console as crawl errors, and Google continues to track and attempt to crawl them over time, suggesting some level of
+  integration with Google's broader crawling infrastructure. The actual SEO impact remains unclear and may be more
+  significant than Google's documentation suggests.
 
 - During the crawling period, Google Crawler collected several URLs that do not exist in the deployed index.html.
 - The collected URLs were not part of any HTML attributes, tags, or sitemap entries, but appeared inside JavaScript code
@@ -131,7 +133,8 @@ These files demonstrate the crawler behavior that triggers phantom URL collectio
 
 ## Conclusion
 
-GoogleOther crawler (Google's research and development crawler) exhibits behavior where it collects and attempts to
-crawl phantom URLs from JavaScript code blocks. While this doesn't directly impact Google Search rankings or indexing
-(as GoogleOther is specifically for R&D purposes), it represents an interesting crawler behavior pattern that website
-owners should be aware of, particularly regarding server load and log analysis.
+GoogleOther crawler exhibits behavior where it collects and attempts to crawl phantom URLs from JavaScript code blocks.
+Despite Google's documentation stating that GoogleOther "has no effect on Google Search or other products," the evidence
+shows these phantom URLs appear in Google Search Console as crawl errors and are persistently tracked by Google's
+systems. This suggests potential integration with Google's broader crawling infrastructure, making the actual SEO impact
+uncertain and potentially more significant than officially documented.
